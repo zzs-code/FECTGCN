@@ -1,0 +1,8 @@
+torch
+torchvision
+cv2
+tqdm
+numpy
+pandas
+sklearn
+einops
